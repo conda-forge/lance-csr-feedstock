@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lance-csr
-  version: "0.18.0"
+  version: "0.19.0"
   # upstream requires Python >=3.12 and builds a cp312 abi3 extension
   python_min: "3.12"
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/lance_csr-${{ version }}.tar.gz
-  sha256: ec385aac56cba59add593d41b2ee622aa952bae19fb8bd8fd820a3f4ef452cd1
+  sha256: 1b456c01d094c2762cb896926e7fd462b89a7391d56cd323442b15265b856217
 
 build:
   number: 0
